@@ -1,0 +1,13 @@
+{
+"manifest_version": 3,
+"name": "osu!numberedlist",
+"version": "1.0",
+"description": "Adds rank numbers next to each top performance on osu! user pages.",
+"content_scripts": [
+{
+"matches": ["*://osu.ppy.sh/users/*"],
+"js": ["content.js"],
+"run_at": "document_idle"
+}
+]
+}
